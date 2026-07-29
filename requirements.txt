@@ -1,15 +1,46 @@
-# Web Framework & Async Processing
+# Web Framework
 fastapi>=0.110.0
 uvicorn>=0.28.0
+python-multipart
+
+# Async / Backend
 celery>=5.3.6
 redis>=5.0.3
 
-# Database & Vector Search
+# Database
 psycopg2-binary>=2.9.9
 sqlalchemy>=2.0.28
 pgvector>=0.2.5
 
-# Data & AI Foundations
+# Validation
 pydantic>=2.6.4
+
+# AI / LLM
 openai>=1.14.1
 langchain-core>=0.1.30
+langchain
+langchain-community
+
+# Embeddings / Vector Search
+sentence-transformers
+faiss-cpu
+
+# Deep Learning
+torch
+torchaudio
+transformers
+
+# Multimodal
+openai-whisper
+Pillow
+opencv-python
+pytesseract
+pydub
+
+# Data
+numpy
+pandas
+requests
+
+# UI (if used)
+streamlit
