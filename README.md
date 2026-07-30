@@ -1,3 +1,4 @@
+
 # Smart Retail Intelligence Core (3-Floor Architecture)
 
 A production-grade, containerized AI engineering system designed to ingest high-volume, unstructured retail data, process it through a stateful multi-agent orchestrator, and expose internal database states to local development workflows using Model Context Protocol (MCP).
@@ -103,3 +104,5 @@ git remote add origin https://github.com/YOUR_USERNAME/smart-retail-intelligence
 
 # Push code to live repository
 git push -u origin main
+=======
+# smart-retail-intelligence-core
